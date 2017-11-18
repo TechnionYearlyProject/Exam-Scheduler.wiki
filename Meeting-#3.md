@@ -12,8 +12,8 @@ Members: Rephael Azoulay.
 Started characterizing the way the DB will be built. Considering dividing the DB according to semesters, with each semester holding its own courses. The DB will also require an API.
 
 ## Algorithm team:
-Members: Yosef Bader, Moisei Vainbaum, Dor Bartov.
-Came with 2 main concepts for building the schedule. Also discussed parsing of files - suggested inserting the current courses manually during development and then allowing users to add / remove individual courses according to changes (Instead of parsing the courses catalog).
+Members: Yosef Bader, Moisei Vainbaum, Dor Bartov.\n
+Came up with 2 main concepts for building the schedule. Also discussed parsing of files - suggested inserting the current courses manually during development and then allowing users to add / remove individual courses according to changes (Instead of parsing the courses catalog).
 
 ## Tanya Brokhman’s notes:
 - The HLD should be updated by next meeting, with each member updating the part relevant to his work. Current HLD isn’t well defined and is too general. Needs to be more specific and use bullet points. Address development environments, clear the phrasing “can be modified manually”, add images of planned user interface.

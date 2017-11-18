@@ -12,7 +12,7 @@ Members: Rephael Azoulay.
 Started characterizing the way the DB will be built. Considering dividing the DB according to semesters, with each semester holding its own courses. The DB will also require an API.
 
 ## Algorithm team:
-Members: Yosef Bader, Moisei Vainbaum, Dor Bartov.\n
+Members: Yosef Bader, Moisei Vainbaum, Dor Bartov.
 Came up with 2 main concepts for building the schedule. Also discussed parsing of files - suggested inserting the current courses manually during development and then allowing users to add / remove individual courses according to changes (Instead of parsing the courses catalog).
 
 ## Tanya Brokhman’s notes:

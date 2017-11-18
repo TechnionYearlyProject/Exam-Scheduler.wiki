@@ -1,7 +1,9 @@
-#Weekly Progress:
+# Sunday 12 11 2017 12:30
+
+# Weekly Progress:
 We worked in teams in the previous week, the progress wasn’t given individually.
 
-#GUI team:
+# GUI team:
 Members: Roey Ashkenazy, Tal Gelber.
 Previously thought of using the C++ Qt library. Now plan on using JavaFX, meaning the project will mostly use Java and JavaFX. Building a calendar seems relatively easy with the library. Made diagrams of the planned GUI, although these are expected to change.
 

@@ -9,7 +9,7 @@ Objectives:
 ## Tal
 * Met with Inbal Shahar, secretary of Industrial Engineering and Management faculty for reviewing similar platform on what we are working on.
 * Updated HLD 4.1 section.
-* Researched on Java FX and Java FX schene builder.
+* Researched on Java FX and Java FX scene builder.
 * Drew a more detailed GUI diagram.
 
 Objectives:

@@ -24,8 +24,8 @@ Objectives:
 * Updated HLD document according to Tanya’s notes.
 * Began research on the calendar class - considering using an existing library.
 * Participated in a meeting with the secretary of the Industrial Engineering and Management faculty, where we reviewed the scheduling system used by her.
+
 Objectives:
 * Fully implement the calendar class.
 * Have a meeting with the entire project’s team to decide on the considered feature mentioned in the logic section in the wiki.
-* Have another meeting with the logic team to further determine our implementation, and assign new responabilites.
-
+* Have another meeting with the logic team to further determine our implementation, and assign new responsibilities.

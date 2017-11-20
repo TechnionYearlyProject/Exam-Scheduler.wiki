@@ -38,4 +38,3 @@ Objectives:
 
 Objectives:
 * Implement the Catalog class.
-* Plan concrete algorithm (step by step) for the application and present it on next meeting

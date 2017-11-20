@@ -29,3 +29,13 @@ Objectives:
 * Fully implement the calendar class.
 * Have a meeting with the entire project’s team to decide on the considered feature mentioned in the logic section in the wiki.
 * Have another meeting with the logic team to further determine our implementation, and assign new responsibilities.
+
+## Moisei
+* Thought about structure of logic part in the app.
+* Participated in a meeting with the logic team where we presented our thoughts, made concrete design decisions and divided the responsibilities- I got Catalog class for implementation.
+* Worked on HLD document- particularly sections 2 and 3.
+* Began to plan Catalog class implementation.
+
+Objectives:
+* Implement the Catalog class.
+* Plan concrete algorithm (step by step) for the application and present it on next meeting

@@ -5,3 +5,14 @@
 
 Objectives:
 * Database implementation
+
+## Tal
+* Met with Inbal Shahar, secretary of Industrial Engineering and Management faculty for reviewing similar platform on what we are working on.
+* Updated HLD 4.1 section.
+* Researched on Java FX and Java FX schene builder.
+* Drew a more detailed GUI diagram.
+
+Objectives:
+* Upload document that describes the GUI to the Wiki.
+* Start implementing the Login window.
+* Figure out how to implement the calenders.

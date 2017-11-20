@@ -17,15 +17,15 @@ Objectives:
 * Start implementing the Login window.
 * Figure out how to implement the calenders.
 
-## Dor Bartov
-- Participated in a meeting with the logic team, where we made concrete design decisions regarding the algorithm.
-- Created the wiki page for the logic part of the project, and updated it with the most recent information.
-- Uploaded the summary of meeting #3.
-- Updated HLD document according to Tanya’s notes.
-- Began research on the calendar class - considering using an existing library.
-- Participated in a meeting with the secretary of the Industrial Engineering and Management faculty, where we reviewed the scheduling system used by her.
+## Dor
+* Participated in a meeting with the logic team, where we made concrete design decisions regarding the algorithm.
+* Created the wiki page for the logic part of the project, and updated it with the most recent information.
+* Uploaded the summary of meeting #3.
+* Updated HLD document according to Tanya’s notes.
+* Began research on the calendar class - considering using an existing library.
+* Participated in a meeting with the secretary of the Industrial Engineering and Management faculty, where we reviewed the scheduling system used by her.
 Objectives:
-- Fully implement the calendar class.
-- Have a meeting with the entire project’s team to decide on the considered feature mentioned in the logic section in the wiki.
-- Have another meeting with the logic team to further determine our implementation, and assign new responabilites.
+* Fully implement the calendar class.
+* Have a meeting with the entire project’s team to decide on the considered feature mentioned in the logic section in the wiki.
+* Have another meeting with the logic team to further determine our implementation, and assign new responabilites.
 

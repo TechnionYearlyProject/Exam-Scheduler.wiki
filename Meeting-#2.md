@@ -1,3 +1,4 @@
+A MEETING WITH MIKA
 ## **11/05/2017, Sunday**
 ### **Overview:**
 • Mika, the secretary of CS faculty, receives predefined exam dates (e.g. first semester courses) from Ullman.  

@@ -6,6 +6,14 @@
 Objectives:
 * Database implementation
 
+## Roey
+* Learned more about Java FX and Scene Builder.
+* Helped build a detailed GUI scheme.
+
+Objectives:
+* Implement 'Semester Picking' screen.
+* Work on Calender - more specifically how to show dates and exam periods in a visual way.
+
 ## Tal
 * Met with Inbal Shahar, secretary of Industrial Engineering and Management faculty for reviewing similar platform on what we are working on.
 * Updated HLD 4.1 section.

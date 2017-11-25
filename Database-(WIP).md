@@ -22,10 +22,8 @@ The directories will contain files using XML format:
 <course>
 	<course_id>234114</course_id>
 	<name>מבוא למדעי המחשב מ</name>
-	<program_semesters>
-		<semester program_id="0">1</semester>
-		<semester program_id="1">1</semester>
-	</program_semesters>
+	<semester program_id="0">1</semester>
+	<semester program_id="1">1</semester>
 </course>
 ```
 * `constraints.xml`: This file contain the several constraints added by the user that must be taken in account when generating an exam schedule. (Format TBD)

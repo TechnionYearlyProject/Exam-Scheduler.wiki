@@ -1,44 +1,44 @@
 Sunday 26/11/2017
 
-##Weekly Progress:
-###Rephael
+## Weekly Progress:
+### Rephael
 * started parsing XML file using a java library
 #### Objectives
 * parsing relevant XML files and collecting all needed data
 * think of a test plan of assinged issues
  
-###Roey
+### Roey
 * finished semester picking window
 #### Objectives
 * start working on a gui calendar 
 * think of a test plan of assinged issues
 
-###Tal 
+### Tal 
 * started implementing Login GUI window
 #### Objectives
 * finish implementing Login window till the next meeting
 * figure out if can use a more constructed gui calendar (like outlook or google calendars)
 * think of a test plan of assinged issues
 
-###Dor
+### Dor
 * holiday
 #### Objectives
 * finish Calendar class
 * think of a test plan of assinged issues
 
-###Moisei
+### Moisei
 * started working on Semester class
 #### Objectives
 * finish Semester class
 * think of a test plan of assinged issues
 
-###Ucef
+### Ucef
 * started working on Course class
 #### Objectives
 * finish Course class
 * think of a test plan of assinged issues
 
-##Tanya Brokhman’s notes:
+## Tanya Brokhman’s notes:
 * Need to define a well covered test plan until next meeting (formal assignment will be published in the webcourse)
 * Next monday attendance is mandatory.
 * Logic team need to create well defined issues (each issue should take about a week) 

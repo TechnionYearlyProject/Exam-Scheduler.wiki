@@ -8,23 +8,29 @@ Example of legal directory name: `2017_winter`.
 The directories will contain files using XML format:
 * `study_programs.xml`: This file will list the several study programs of the faculty, such as "מסלול כללי ארבע-שנתי".
 ```XML
-<program>
-	<name>מסלול כללי ארבע-שנתי</name>
-	<program_id>0</program_id>
-</program>
-<program>
-	<name>מסלול כללי תלת-שנתי</name>
-	<program_id>1</program_id>
-</program>
+<programs>
+	<program>מסלול כללי ארבע-שנתי</program>
+	<program>מסלול כללי תלת-שנתי</program>
+	<program>הנדסת תוכנה</program>
+</programs>
 ```
 * `courses.xml`: This file will list all of the courses to be scheduled in the semester's exam period. Each course is described by its course number, its course name and in which semester it appears in the different study programs.
 ```XML
-<course>
-	<course_id>234114</course_id>
-	<name>מבוא למדעי המחשב מ</name>
-	<semester program_id="0">1</semester>
-	<semester program_id="1">1</semester>
-</course>
+<courses>
+	<course>
+		<course_id>104166</course_id>
+		<name>אלגברה א</name>
+		<semester program="מסלול כללי ארבע-שנתי">1</semester>
+		<semester program="מסלול כללי תלת-שנתי">1</semester>
+	</course>
+	<course>
+		<course_id>234114</course_id>
+		<name>מבוא למדעי המחשב מ</name>
+		<semester program="מסלול כללי ארבע-שנתי">1</semester>
+		<semester program="מסלול כללי תלת-שנתי">1</semester>
+		<semester program="הנדסת תוכנה">1</semester>
+	</course>
+</courses>
 ```
 * `constraints.xml`: This file contain the several constraints added by the user that must be taken in account when generating an exam schedule. (Format TBD)
 * `scheduleA.xml` and `scheduleB.xml`: Those files represent the output of the scheduling algorithm. (Format TBD)

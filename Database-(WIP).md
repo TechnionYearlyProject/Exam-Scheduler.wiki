@@ -32,8 +32,34 @@ The directories will contain files using XML format:
 	</course>
 </courses>
 ```
-* `constraints.xml`: This file contain the several constraints added by the user that must be taken in account when generating an exam schedule. (Format TBD)
+* `constraints.xml`: This file contain the several constraints added by the user that must be taken in account when generating an exam schedule.
+```XML
+<constraints>
+    <scheduleA>
+        <constraint>
+            <course_id>104031</course_id>
+            <start_date>01-01-2017</start_date>
+            <end_date>07-01-2017</end_date>
+        </constraint>
+    </scheduleA>
+    <scheduleB>
+    </scheduleB>
+</constraints>
+```
 * `scheduleA.xml` and `scheduleB.xml`: Those files represent the output of the scheduling algorithm. (Format TBD)
+```XML
+<schedule>
+    <start_date>01-01-2017</start_date>
+    <end_date>01-02-2017</end_date>
+    <day date="03-02-2017">
+        <exam hour="09:00">104031</exam>
+        <exam hour="13:00">104166</exam>
+    </day>
+    <day date="07-02-2017">
+        <exam hour="09:00">234114</exam>
+    </day>
+</schedule>
+```
 
 # The Database Class
 The program uses the Database class as a factory to create, load and save semesters. It essentially handle the XML parsing and writing of the files describes above, and the generation of Semester object. The Database class provide the following functions:

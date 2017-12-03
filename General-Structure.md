@@ -1,4 +1,3 @@
-# General Structure
 The main database of the program is divided between several directories. Each directory contains all the files related to a specific semester, and its name will be named under the following policy: **{year}_{semester}**, where:
 1. **{year}** indicates the year of the semester (must be 4 digits).
 2. **{semester}** can be either **winter**, **spring** or **summer**.

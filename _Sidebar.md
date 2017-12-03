@@ -3,7 +3,8 @@
 ### GUI
 * [[GUI Design]]
 ### Database
-* [[Database (WIP)]]
+* [[General Structure]]
+* [[Database API]]
 ### Guides
 * [[Git IntelliJ Guide]]
 ### Meetings

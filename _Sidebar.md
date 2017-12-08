@@ -5,6 +5,7 @@
 ### Database
 * [[General Structure]]
 * [[Database API]]
+* [[Semester API (WIP)]]
 ### Guides
 * [[Git IntelliJ Guide]]
 ### Meetings

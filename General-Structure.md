@@ -34,24 +34,24 @@ The directories will contain files using XML format:
 * `constraintsA.xml` and `constraintsB.xml`: This file contain the several constraints added by the user that must be taken in account when generating an exam schedule.
 ```XML
 <constraints>
-    <constraint>
-        <course_id>104031</course_id>
-        <start_date>01-01-2017</start_date>
-        <end_date>07-01-2017</end_date>
-    </constraint>
+	<constraint>
+		<course_id>104031</course_id>
+		<start_date>01-01-2017</start_date>
+		<end_date>07-01-2017</end_date>
+	</constraint>
 </constraints>
 ```
 * `scheduleA.xml` and `scheduleB.xml`: Those files represent the output of the scheduling algorithm. (Format TBD)
 ```XML
 <schedule>
-    <start_date>01-01-2017</start_date>
-    <end_date>01-02-2017</end_date>
-    <day date="03-02-2017">
-        <exam hour="09:00">104031</exam>
-        <exam hour="13:00">104166</exam>
-    </day>
-    <day date="07-02-2017">
-        <exam hour="09:00">234114</exam>
-    </day>
+	<start_date>01-01-2017</start_date>
+	<end_date>01-02-2017</end_date>
+	<day date="03-02-2017">
+		<exam hour="09:00">104031</exam>
+		<exam hour="13:00">104166</exam>
+	</day>
+	<day date="07-02-2017">
+		<exam hour="09:00">234114</exam>
+	</day>
 </schedule>
 ```

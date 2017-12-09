@@ -55,7 +55,7 @@ Exceptions:
 * `StudyProgramUnknown`: There is no study program with the given program name.
 
 #### `unregisterCourse()`
-Remove the semester at which the course should be taken, in the given study program.
+Remove the semester at which the course should be taken, in the given study program. The method has no effect if the course is not registered in the given study program.
 
 Parameters:
 * `courseId`: The ID number of the course.
@@ -100,4 +100,43 @@ Exceptions:
 * `ScheduleDateAlreadyTaken`: There is already an exam scheduled to the same date.
 
 #### `unscheduleCourse()`
-Remove the exam date defined to a course.
+Remove the exam date defined to a course. The method has no effect if the course has no exam date.
+
+Parameters:
+* `courseId`: The ID number of the course.
+* `moed`: The exam period to update.
+
+#### `getSchedule()`
+Return a map of the courses that have an exam date and their exam date, in the given exam period.
+
+Parameters:
+* `moed`: The wanted exam period.
+
+## Constraints methods
+#### `setConstraint()`
+Define a range of days where it is allowed to schedule the exam of a course.
+
+Parameters:
+* `courseId`: The ID number of the course.
+* `moed`: The wanted exam period.
+* `start`: The start date of the constraint.
+* `end`: The end date of the constraint.
+
+Exceptions:
+* `CourseUnknown`: There is no course with the given course ID in the Semester.
+* `DateOutOfSchedule`: One of the given dates is not between the start and end date of the exam period.
+* `UninitializedSchedule`: The exam period's start and/or end dates are not defined.
+* `InvalidConstraint`: The start date of the constraint is after the end date.
+
+#### `removeConstraint()`
+Remove the defined range of days where it is allowed to schedule the exam of a course. The method has no effect if no constraint was defined for the course or if there is no course with the given ID in the Semester.
+
+Parameters:
+* `courseId`: The ID number of the course.
+* `moed`: The wanted exam period.
+
+#### `getConstraintList()`
+Return a map of the courses that have a constraint and their constraint in the given exam period.
+
+Parameters:
+* `moed`: The wanted exam period.

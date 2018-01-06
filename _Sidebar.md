@@ -15,3 +15,4 @@
 * [[Meeting #4]]
 * [[Meeting #5]]
 * [[Meeting #6]]
+* [[Meeting #7]]

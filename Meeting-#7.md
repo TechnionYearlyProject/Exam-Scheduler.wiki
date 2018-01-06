@@ -9,9 +9,10 @@
 ### -----------------------------------------------------------------------------  
 ## Roey:  
 * Building mockup schedule (relevant for the POC presentation).  
-* 
+* Vacation week
 ### Objectives:  
-
+Work on adding/removing courses for the main calendar screen.
+Integerating the different screens of the GUI.
 ### -----------------------------------------------------------------------------  
 ## Tal:  
 * Vacation week.  
